@@ -44,3 +44,11 @@ pub fn create_routes() -> Router {
     Router::new().route("/new", get(|| async { "hello" }))
 }
 ```
+
+Aditional commands...
+```bash
+cargo watch -x run # you can install by cargo install cargo-watch
+arch -arm64 brew install tree # to get tree view of directory
+tree -L 2 -I target # 2 levels and ignore target directory
+cargo watch -x run # as ruby shotgun
+```
