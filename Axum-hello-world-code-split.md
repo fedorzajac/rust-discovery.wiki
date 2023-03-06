@@ -52,3 +52,5 @@ arch -arm64 brew install tree # to get tree view of directory
 tree -L 2 -I target # 2 levels and ignore target directory
 cargo watch -x run # as ruby shotgun
 ```
+
+good example: [https://github.com/tokio-rs/axum/discussions/555](https://github.com/tokio-rs/axum/discussions/555)
